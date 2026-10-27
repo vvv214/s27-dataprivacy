@@ -1,0 +1,54 @@
+# Jekyll build artifacts
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+.venv/
+.venv
+.venv-labs/
+
+# Local drafts/notes not meant for publishing
+note.md
+notes/
+materials/
+labs/
+grading/
+solutions/
+project/
+
+# Editor
+.vscode/
+.claude/
+.playwright-cli/
+
+# Python / Jupyter caches
+.pytest_cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Notebook artifacts (plots, temporary outputs)
+artifacts/
+labs/artifacts/
+
+# Student data (do not commit)
+labs/*submissions*
+labs/grading/
+labs/solutions/
+labs/mp-spdz/
+labs/.claude/
+labs/setup/mpc_noise_utils/
+notes/*.csv
+notes/*Student Analysis Report.csv
+
+# Agent Context
+GEMINI.md
+AGENTS.md
+CLAUDE.md
