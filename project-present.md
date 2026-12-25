@@ -58,12 +58,12 @@ Show that the break works and turn the repair into a realistic plan.
 - Give a disclosure plan if the break is a real vulnerability.
 - Include a timeline and fallback scope.
 
-## 3. Poster/demo (Week 16, 10%)
+## 3. Poster/demo (Week 15, 10%)
 
 **Objective**
 
 Present the break and the repair clearly to classmates who may not know the
-target. The class holds one poster/demo session during the final meeting.
+target. The class holds one poster/demo session in class on Wednesday, April 28.
 
 **Expectations**
 

@@ -93,7 +93,7 @@ its own. Publication-level novelty is not required.
 |---|---|---|---:|
 | Project pitch | 7 | short in-class presentation of the target and planned break | 10% |
 | Proposal: break report | 10 | written break evidence and repair plan | 5% |
-| Poster/demo | 16 | break, repair, and re-run, presented in the final class | 10% |
+| Poster/demo | 15 | break, repair, and re-run, presented in class on April 28 | 10% |
 | Final report | 16 | focused written report | 5% |
 
 For milestone logistics, see the [project milestone guide](project-present.html).
@@ -107,8 +107,9 @@ not a fixed menu.
 - **Agent memory and tools**: an open-source agent framework leaks one user's
   memory or tool output to another; repair it with isolation and an
   information-flow policy, or with DP for statistics shared across users.
-- **Released models**: a public fine-tuned model memorizes training records;
-  retrain with DP-SGD and measure extraction and membership inference again.
+- **Released models**: a public fine-tuned model or fine-tuning pipeline
+  memorizes training records; retrain with DP-SGD and measure extraction,
+  membership inference, and canary exposure again.
 - **Data and statistics releases**: a public release is open to linkage or
   reconstruction; replace it with a DP release or DP synthetic data and compare
   utility on the release's intended uses.
@@ -151,6 +152,13 @@ Be careful with privacy claims:
   information across the same user, session, capture, or trace.
 - If you use an LLM judge, validate it with examples, manual checks, or a clear
   calibration procedure.
+- For memorization in a model you train or fine-tune, plant canaries whose
+  secrets are drawn uniformly from a known candidate set. Report exposure and
+  exact recovery separately, with the candidate-set size, the number of times
+  each canary appears, where it appears in training, the learning-rate
+  schedule, and whether the secret is visible, encoded, or hidden in the input.
+  Low exposure for a secret that is visible in the input measures copying, not
+  privacy.
 - For attacks on LLM or agent systems, count a leak only when a planted secret
   is verified. A refused request that was talked around, a plausible-looking
   name, or a guessed value is not evidence. Report the query and token budget,

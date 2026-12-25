@@ -7,7 +7,7 @@
 
 <p class="overview-back"><a href="index.html">Back to the course homepage</a></p>
 
-<p class="syllabus-subtitle">Spring 2027 syllabus | Draft, October 27, 2026</p>
+<p class="syllabus-subtitle">Spring 2027 syllabus | Tentative, December 25, 2026</p>
 
 ## Course information
 
@@ -16,8 +16,9 @@
 | Course | CS 6501, Special Topics in Computer Science: Data Privacy |
 | Instructor | [Tianhao Wang](https://tianhao.wang) |
 | Email | [tianhao@virginia.edu](mailto:tianhao@virginia.edu) |
-| Meetings | TBD |
-| Classroom | TBD |
+| Section | 004 (SIS 16028) |
+| Meetings | Monday and Wednesday, 11:00 AM-12:15 PM |
+| Classroom | To be announced |
 | Term | January 20-May 4, 2027 |
 | Office hours | Instructor after each class; TA by appointment |
 | Public course site | [tianhao.wang/s27-dataprivacy](https://tianhao.wang/s27-dataprivacy/) |
@@ -39,10 +40,10 @@ configuration, accounting, and tests.
 
 We begin with privacy attacks, then study ML security threats and defenses
 before returning to anonymization and its limits. We then develop differential
-privacy and privacy-utility trade-offs, private
-machine learning, synthetic data, and privacy-enhancing technologies including
-secure multi-party computation, homomorphic encryption, trusted execution
-environments, and oblivious RAM. The course emphasizes technical judgment,
+privacy and privacy-utility trade-offs, private machine learning,
+memorization audits, synthetic data, and privacy-enhancing technologies
+including secure multi-party computation, homomorphic encryption, trusted
+execution environments, and oblivious RAM. The course emphasizes technical judgment,
 reproducible evidence, and clear communication.
 
 ## Learning objectives
@@ -265,13 +266,15 @@ involving other people may need IRB review. A real vulnerability is reported
 through the maintainer's or vendor's disclosure channel before it is presented,
 and no deliverable publishes working exploit details for an unpatched issue.
 The instructor approves each target at the pitch, and evidence gathered outside
-these rules does not count.
+these rules does not count. A memorization break on a model the team trains or
+fine-tunes uses planted canaries and reports exposure and exact recovery
+separately.
 
 The project has no leaderboard or required peer attack. The in-class project
 pitch presents the target and planned break in Week 7, after the attack
 material. The written proposal reports the break and the repair plan in
-Week 10. The poster/demo and final report, which show the repair and the
-before-and-after evidence, are due in Week 16. See the
+Week 10. The poster/demo in Week 15 and the final report in Week 16 show the
+repair and the before-and-after evidence. See the
 [milestone guide](project-present.html) and [project rubric](project-rubric.html).
 
 ### Quizzes
@@ -288,9 +291,9 @@ Coverage:
 
 - Quiz 1 (Week 9): privacy attacks, ML security, anonymization, and the DP
   material covered through Week 6.
-- Quiz 2 (Week 13): DP mechanisms, composition and accounting, private
-  learning, cryptography, and MPC, through Week 12. Homomorphic encryption,
-  taught afterward, is not included.
+- Quiz 2 (Week 14): DP mechanisms, composition and accounting, private
+  learning, memorization audits, cryptography, and MPC, through the first
+  Week 13 class. Homomorphic encryption, taught afterward, is not included.
 
 Guest lectures and optional readings are not part of these quiz scopes.
 If lectures move, the announced scope will reflect material actually
@@ -418,19 +421,17 @@ through [Just Report It](https://justreportit.virginia.edu/).
 | 7 | Mar 1-5 | In-class project pitch presentations of break targets; guest lecture: privacy in industry | Project pitch |
 | 8 | Mar 8-12 | No class: spring recess | |
 | 9 | Mar 15-19 | Quiz 1; private selection: report noisy max and the exponential mechanism | Quiz 1; Lab 2 due; Lab 3 released |
-| 10 | Mar 22-26 | Sparse vector, range queries, DP-SGD, and AIM; PETs and symmetric-key cryptography: hashes and MACs | Project proposal (break report) due |
-| 11 | Mar 29-Apr 2 | Public-key cryptography and Diffie-Hellman; RSA, digital signatures, and timing attacks | |
-| 12 | Apr 5-9 | Secure multiparty computation: garbled circuits and oblivious transfer; MPC: secret sharing and security models | Lab 3 due; Lab 4 released |
-| 13 | Apr 12-16 | Guest lecture: oblivious RAM (ORAM); Quiz 2 | Quiz 2 |
-| 14 | Apr 19-23 | Homomorphic encryption and private computation; guest lecture: TEEs and confidential LLM serving | |
-| 15 | Apr 26-30 | Privacy applications and review; flexible session for unfinished material and a project repair clinic | Lab 4 due |
-| 16 | May 3-7 | Poster/demo session and course recap; no class after courses end on May 4 | Poster/demo; final report |
+| 10 | Mar 22-26 | Sparse vector, range queries, DP-SGD, and AIM; memorization audits: canary exposure and ε lower bounds | Project proposal (break report) due |
+| 11 | Mar 29-Apr 2 | PETs and symmetric-key cryptography: hashes and MACs; public-key cryptography and Diffie-Hellman | |
+| 12 | Apr 5-9 | RSA, digital signatures, and timing attacks; secure multiparty computation: garbled circuits and oblivious transfer | Lab 3 due; Lab 4 released |
+| 13 | Apr 12-16 | MPC: secret sharing and security models; guest lecture: oblivious RAM (ORAM) | |
+| 14 | Apr 19-23 | Quiz 2; homomorphic encryption and private computation | Quiz 2 |
+| 15 | Apr 26-30 | Guest lecture: TEEs and confidential LLM serving; poster/demo session (April 28) | Lab 4 due; Poster/demo |
+| 16 | May 3-7 | Privacy applications and review (asynchronous, May 3); no class after courses end on May 4 | Final report |
 
 Local DP, zero-knowledge proofs, verifiable computation, and network privacy
-are optional extensions rather than scheduled core lectures. The second
-Week 15 meeting is a flexible session for unfinished material and project
-repair questions. The course meets twice a week; the meeting days will be set
-when the timetable is published.
+are optional extensions rather than scheduled core lectures. The course meets
+on Mondays and Wednesdays.
 
 The [full schedule](schedule.html) is tentative. Exact deadlines will appear in
 Canvas. Changes after the start of the term will be communicated in writing and

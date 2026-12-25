@@ -93,7 +93,7 @@ will release: an answer, a trained model, or a reusable dataset.
     <div class="defense-story-copy">
       <h3>Bound influence during model training</h3>
       <p>DP-SGD limits each training example's influence before a model update. It computes per-example gradients, clips each one to a fixed norm, aggregates them, and adds Gaussian noise. A privacy accountant then tracks the cumulative cost across many training steps.</p>
-      <p>The diagram is simple; a correct implementation is not. Sampling assumptions, clipping location, record boundaries, noise calibration, and accounting must agree. You will use JAX Privacy to trace those choices from configuration to code and test whether a claimed guarantee matches the training run.</p>
+      <p>The diagram is simple; a correct implementation is not. Sampling assumptions, clipping location, record boundaries, noise calibration, and accounting must agree. You will use JAX Privacy to trace those choices from configuration to code and test whether a claimed guarantee matches the training run. You will also plant canaries in a trained model, measure their exposure, and see what that measurement can and cannot certify about ε.</p>
     </div>
   </section>
   <section class="defense-story">
