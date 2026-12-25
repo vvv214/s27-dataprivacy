@@ -22,7 +22,7 @@
 | Term | January 20-May 4, 2027 |
 | Office hours | Instructor after each class; TA by appointment |
 | Public course site | [tianhao.wang/s27-dataprivacy](https://tianhao.wang/s27-dataprivacy/) |
-| Canvas | Link to be posted |
+| Canvas | [CS 6501-004](https://canvas.its.virginia.edu/courses/200269) |
 
 Canvas is the authoritative source for announcements, release bundles,
 submissions, grades, and any date changes. The public site contains the durable

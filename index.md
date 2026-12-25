@@ -46,7 +46,7 @@ is ungraded and is not an enrollment requirement.
 - Time: Monday and Wednesday, 11:00 AM-12:15 PM
 - Office hours: instructor after each class; TA by appointment
 - Dates: January 20-May 4, 2027
-- Canvas: link to be posted
+- [Canvas](https://canvas.its.virginia.edu/courses/200269)
 - Format: in-person lectures, short practicals, four varied labs, quizzes, Canvas exit surveys, and a break-and-repair final project
 - Syllabus: [Spring 2027 syllabus](syllabus.html)
 - Policies: [course policies](policy.html)
